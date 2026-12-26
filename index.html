@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dünyayı Keşfet: Ülkeleri, şehirleri, kültürleri, yemekleri ve seyahat seçeneklerini keşfet.">
+    <title>Dünyayı Keşfet | Gezi ve Seyahat Rehberi</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Kendi CSS dosyamız -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-globe-americas"></i> Dünyayı Keşfet
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinations">Destinasyonlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#guide">Ülke Rehberi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#places">Gezilecek Yerler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#transport">Ulaşım</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#accommodation">Konaklama</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#food">Dünya Mutfakları</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Gezi Planla</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO / ANA SAYFA -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <span class="hero-label">YENİ YERLER, YENİ HİKÂYELER</span>
+            <h1>Dünyayı Keşfet,<br><span>Hayallerinin Peşinden Git.</span></h1>
+            <p>
+                Farklı ülkeleri tanı, yeni kültürler keşfet ve unutulmaz
+                yolculuklar için ilham al. Dünyanın güzellikleri seni bekliyor!
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn btn-main">Destinasyonları Keşfet</a>
+                <a href="#guide" class="btn btn-outline-light">Ülke Rehberini İncele</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- POPÜLER DESTİNASYONLAR -->
+    <section class="section-padding" id="destinations">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">DÜNYANIN DÖRT BİR YANINDAN</span>
+                <h2>Popüler Destinasyonlar</h2>
+                <p>Bir sonraki yolculuğun için ilham verecek ülkeleri keşfet.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#turkey" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=85"
+                                alt="İstanbul ve Boğaz manzarası">
+                            <div class="destination-overlay">
+                                <span>Avrupa ve Asya</span>
+                                <h3>Türkiye</h3>
+                                <p>İstanbul, Kapadokya, Antalya</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#italy" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=85"
+                                alt="İtalya kıyı şehri">
+                            <div class="destination-overlay">
+                                <span>Avrupa</span>
+                                <h3>İtalya</h3>
+                                <p>Roma, Venedik, Floransa</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#france" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=85"
+                                alt="Paris Eyfel Kulesi">
+                            <div class="destination-overlay">
+                                <span>Avrupa</span>
+                                <h3>Fransa</h3>
+                                <p>Paris, Nice, Lyon</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#japan" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=85"
+                                alt="Japonya geleneksel sokakları">
+                            <div class="destination-overlay">
+                                <span>Asya</span>
+                                <h3>Japonya</h3>
+                                <p>Tokyo, Kyoto, Osaka</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#greece" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=85"
+                                alt="Yunanistan Santorini">
+                            <div class="destination-overlay">
+                                <span>Avrupa</span>
+                                <h3>Yunanistan</h3>
+                                <p>Athens, Santorini, Mykonos</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#spain" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=800&q=85"
+                                alt="İspanya mimarisi">
+                            <div class="destination-overlay">
+                                <span>Avrupa</span>
+                                <h3>İspanya</h3>
+                                <p>Barcelona, Madrid, Sevilla</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#switzerland" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=85"
+                                alt="İsviçre Alpleri">
+                            <div class="destination-overlay">
+                                <span>Avrupa</span>
+                                <h3>İsviçre</h3>
+                                <p>Zürih, Luzern, Interlaken</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <a href="#netherlands" class="destination-link">
+                        <div class="destination-card">
+                            <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=800&q=85"
+                                alt="Hollanda Amsterdam kanalları">
+                            <div class="destination-overlay">
+                                <span>Avrupa</span>
+                                <h3>Hollanda</h3>
+                                <p>Amsterdam, Rotterdam, Utrecht</p>
+                                <span class="destination-button">Ülkeyi Keşfet <i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ÜLKE REHBERİ -->
+    <section class="section-padding guide-section" id="guide">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">ÜLKELERİ DAHA YAKINDAN TANI</span>
+                <h2>Ülke Rehberi</h2>
+                <p>Ülkelerin coğrafyasını, tarihini, kültürünü ve öne çıkan şehirlerini tanı.</p>
+            </div>
+
+            <!-- TÜRKİYE -->
+            <article class="country-box row g-0" id="turkey">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1000&q=85"
+                        alt="Türkiye İstanbul manzarası">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">AVRUPA VE ASYA</span>
+                    <h3>Türkiye</h3>
+                    <p>
+                        Türkiye, Avrupa ile Asya arasında yer alan ve farklı medeniyetlerin
+                        izlerini taşıyan bir ülkedir. Üç tarafı denizlerle çevrilidir.
+                        Başkenti Ankara, en büyük şehri İstanbul'dur. Karadeniz, Ege ve
+                        Akdeniz kıyıları farklı doğal güzelliklere sahiptir.
+                    </p>
+                    <p>
+                        Anadolu toprakları Hitit, Frig, Urartu, Roma, Bizans ve Osmanlı
+                        gibi birçok uygarlığa ev sahipliği yapmıştır. Bu tarihî birikim;
+                        mimaride, müzelerde, geleneklerde ve günlük yaşamda görülebilir.
+                        Türk mutfağı da bölgelere göre değişen zengin yemek çeşitleriyle tanınır.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Ankara</span></div>
+                        <div><strong>Dil</strong><span>Türkçe</span></div>
+                        <div><strong>Para Birimi</strong><span>Türk lirası (TRY)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>İstanbul, İzmir, Antalya, Ankara</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Kapadokya'nın peri bacaları, İstanbul'un tarihî yapıları, Pamukkale'nin travertenleri ve Akdeniz
+                        kıyıları ülkenin önemli turizm değerlerindendir.</p>
+                    <a href="https://goturkiye.com/" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- İTALYA -->
+            <article class="country-box row g-0" id="italy">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85"
+                        alt="İtalya kıyı manzarası">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">GÜNEY AVRUPA</span>
+                    <h3>İtalya</h3>
+                    <p>
+                        İtalya, Akdeniz'de çizme biçimindeki yarımadasıyla tanınan bir
+                        Güney Avrupa ülkesidir. Başkenti Roma'dır. Ülke; tarihî şehirleri,
+                        sanat eserleri, mimarisi, moda sektörü ve mutfağıyla dünyanın
+                        en çok ilgi gören turizm merkezlerinden biridir.
+                    </p>
+                    <p>
+                        Roma İmparatorluğu'nun merkezi olan İtalya, Rönesans döneminde
+                        sanat ve bilim alanlarında büyük gelişmelere sahne olmuştur.
+                        Leonardo da Vinci ve Michelangelo gibi sanatçılar bu kültürel
+                        mirasın önemli isimleridir. Pizza, makarna ve risotto ülkenin
+                        tanınan yemekleri arasındadır.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Roma</span></div>
+                        <div><strong>Dil</strong><span>İtalyanca</span></div>
+                        <div><strong>Para Birimi</strong><span>Euro (EUR)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Roma, Venedik, Milano, Floransa</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Kolezyum, Venedik kanalları, Pisa Kulesi, Floransa'nın sanat eserleri ve Amalfi kıyıları önemli
+                        turistik noktalardır.</p>
+                    <a href="https://www.italia.it/en" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- FRANSA -->
+            <article class="country-box row g-0" id="france">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fransa Paris manzarası">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">BATI AVRUPA</span>
+                    <h3>Fransa</h3>
+                    <p>
+                        Fransa, Batı Avrupa'da bulunan ve başkenti Paris olan bir ülkedir.
+                        Sanat, moda, mimari, edebiyat ve gastronomi alanlarında dünya
+                        çapında etkili bir kültüre sahiptir. Ülkenin farklı bölgelerinde
+                        deniz kıyıları, dağlar, tarihi kasabalar ve üzüm bağları bulunur.
+                    </p>
+                    <p>
+                        Fransız Devrimi, ülkenin ve Avrupa tarihinin önemli dönüm
+                        noktalarından biridir. Louvre Müzesi, Orsay Müzesi ve tarihî
+                        saraylar Fransa'nın kültürel zenginliğini yansıtır. Kruvasan,
+                        baget ekmek ve çeşitli peynirler Fransız mutfağının bilinen
+                        lezzetlerindendir.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Paris</span></div>
+                        <div><strong>Dil</strong><span>Fransızca</span></div>
+                        <div><strong>Para Birimi</strong><span>Euro (EUR)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Paris, Lyon, Nice, Bordeaux</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Eyfel Kulesi, Louvre Müzesi, Versay Sarayı, Fransız Rivierası ve Mont Saint-Michel ülkenin dikkat
+                        çeken yerlerindendir.</p>
+                    <a href="https://www.france.fr/en/" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- YUNANİSTAN -->
+            <article class="country-box row g-0" id="greece">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1000&q=85"
+                        alt="Yunanistan Santorini adası">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">GÜNEY AVRUPA</span>
+                    <h3>Yunanistan</h3>
+                    <p>
+                        Yunanistan, Balkan Yarımadası'nın güneyinde yer alan bir ülkedir.
+                        Başkenti Atina'dır. Çok sayıda adaya ve uzun bir kıyı şeridine
+                        sahiptir. Antik dönemden kalan yapıları, deniz turizmi ve
+                        geleneksel köyleriyle tanınır.
+                    </p>
+                    <p>
+                        Antik Yunan uygarlığı; felsefe, tiyatro, matematik, demokrasi
+                        ve sanat tarihi üzerinde önemli etkiler bırakmıştır. Sokrates,
+                        Platon ve Aristoteles bu düşünce geleneğinin öne çıkan
+                        isimlerindendir. Zeytinyağı, deniz ürünleri, Yunan salatası ve
+                        musakka mutfağının tanınan örnekleridir.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Atina</span></div>
+                        <div><strong>Dil</strong><span>Yunanca</span></div>
+                        <div><strong>Para Birimi</strong><span>Euro (EUR)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Atina, Selanik, Rodos, Heraklion</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Akropolis, Santorini, Meteora manastırları, Delphi antik alanı ve Girit Adası ülkenin önemli gezi
+                        noktalarıdır.</p>
+                    <a href="https://www.visitgreece.gr/" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- İSPANYA -->
+            <article class="country-box row g-0" id="spain">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1000&q=85"
+                        alt="İspanya şehir manzarası">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">GÜNEYBATI AVRUPA</span>
+                    <h3>İspanya</h3>
+                    <p>
+                        İspanya, İber Yarımadası'nda bulunan ve başkenti Madrid olan
+                        bir ülkedir. Akdeniz ve Atlas Okyanusu kıyılarında farklı
+                        coğrafi özelliklere sahiptir. Mimari, müzik, dans, futbol ve
+                        festivaller ülkenin kültürel yaşamında önemli yer tutar.
+                    </p>
+                    <p>
+                        İspanya'nın tarihî gelişiminde Roma, Vizigot ve Endülüs
+                        dönemlerinin izleri görülür. Bu farklı dönemler özellikle
+                        mimaride kendini gösterir. Barselona'daki Sagrada Familia
+                        ve Granada'daki Elhamra Sarayı önemli kültürel yapılardandır.
+                        Tapas, paella ve churros ülkenin tanınan lezzetleridir.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Madrid</span></div>
+                        <div><strong>Dil</strong><span>İspanyolca</span></div>
+                        <div><strong>Para Birimi</strong><span>Euro (EUR)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Madrid, Barselona, Sevilla, Valencia</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Sagrada Familia, Elhamra Sarayı, Park Güell, Prado Müzesi ve Sevilla'nın tarihî merkezi görülmeye
+                        değer yerlerdir.</p>
+                    <a href="https://www.spain.info/en/" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- JAPONYA -->
+            <article class="country-box row g-0" id="japan">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Japonya Kyoto sokakları">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">DOĞU ASYA</span>
+                    <h3>Japonya</h3>
+                    <p>
+                        Japonya, Doğu Asya'da Pasifik Okyanusu üzerinde bulunan bir
+                        ada ülkesidir. Başkenti Tokyo'dur. Geleneksel kültürü ile
+                        gelişmiş teknolojisi bir arada bulunur. Tapınaklar, bahçeler,
+                        modern şehirler ve doğal manzaralar ülkenin dikkat çeken
+                        özelliklerindendir.
+                    </p>
+                    <p>
+                        Japon kültüründe geleneksel sanatlar, çay seremonisi,
+                        kaligrafi ve festivaller önemli yer tutar. Şintoizm ve
+                        Budizm ülkenin tarihî ve kültürel yaşamını etkilemiştir.
+                        Anime, manga ve teknoloji alanındaki üretimleri de dünya
+                        çapında ilgi görür. Sushi, ramen ve tempura bilinen
+                        Japon yemeklerindendir.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Tokyo</span></div>
+                        <div><strong>Dil</strong><span>Japonca</span></div>
+                        <div><strong>Para Birimi</strong><span>Japon yeni (JPY)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Tokyo, Kyoto, Osaka, Hiroshima</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Fuji Dağı, Kyoto tapınakları, Tokyo'nun modern bölgeleri, Nara Parkı ve Hiroşima Barış Anıtı
+                        önemli ziyaret noktalarıdır.</p>
+                    <a href="https://www.japan.travel/en/" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- İSVİÇRE -->
+            <article class="country-box row g-0" id="switzerland">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=85"
+                        alt="İsviçre dağ manzarası">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">ORTA AVRUPA</span>
+                    <h3>İsviçre</h3>
+                    <p>
+                        İsviçre, Orta Avrupa'da bulunan ve Alp Dağları'nın önemli
+                        bir bölümünü kapsayan bir ülkedir. Başkenti Bern'dir.
+                        Dağları, gölleri, düzenli şehirleri ve demir yolu ulaşım
+                        ağıyla tanınır. Doğa turizmi ve kış sporları ülke
+                        ekonomisinde önemli bir yere sahiptir.
+                    </p>
+                    <p>
+                        İsviçre'nin dört ulusal dili vardır: Almanca, Fransızca,
+                        İtalyanca ve Romanşça. Bu dil çeşitliliği ülkenin farklı
+                        bölgelerinde kültürel zenginlik oluşturur. Ülke ayrıca
+                        saatçilik, çikolata üretimi ve finans sektörüyle de
+                        tanınmaktadır.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Bern</span></div>
+                        <div><strong>Diller</strong><span>Almanca, Fransızca, İtalyanca, Romanşça</span></div>
+                        <div><strong>Para Birimi</strong><span>İsviçre frangı (CHF)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Zürih, Cenevre, Luzern, Bern</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Jungfrau bölgesi, Matterhorn Dağı, Luzern Gölü, Ren Şelalesi ve Zermatt ülkenin doğal
+                        güzellikleri arasındadır.</p>
+                    <a href="https://www.myswitzerland.com/en/" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+            <!-- HOLLANDA -->
+            <article class="country-box row g-0" id="netherlands">
+                <div class="col-lg-5">
+                    <img class="country-image"
+                        src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1000&q=85"
+                        alt="Hollanda Amsterdam kanalları">
+                </div>
+                <div class="col-lg-7 country-content">
+                    <span class="country-label">BATI AVRUPA</span>
+                    <h3>Hollanda</h3>
+                    <p>
+                        Hollanda, Kuzeybatı Avrupa'da bulunan ve başkenti
+                        Amsterdam olan bir ülkedir. Düz arazileri, kanalları,
+                        bisiklet kültürü ve lale bahçeleriyle bilinir. Ülkenin
+                        önemli bir bölümü deniz seviyesine yakın veya deniz
+                        seviyesinin altındadır.
+                    </p>
+                    <p>
+                        Hollanda, 17. yüzyılda sanat ve ticaret alanlarında
+                        önemli bir gelişme yaşamıştır. Rembrandt ve Vermeer
+                        gibi ressamlar bu dönemin tanınan sanatçılarıdır.
+                        Bisiklet günlük ulaşımın önemli bir parçasıdır.
+                        Stroopwafel, gouda peyniri ve geleneksel patates
+                        yemekleri mutfak kültüründe yer alır.
+                    </p>
+                    <div class="info-grid">
+                        <div><strong>Başkent</strong><span>Amsterdam</span></div>
+                        <div><strong>Dil</strong><span>Felemenkçe</span></div>
+                        <div><strong>Para Birimi</strong><span>Euro (EUR)</span></div>
+                        <div><strong>Öne Çıkan Şehirler</strong><span>Amsterdam, Rotterdam, Utrecht, Lahey</span></div>
+                    </div>
+                    <h5>Öne Çıkan Özellikler</h5>
+                    <p>Amsterdam kanalları, Rijksmuseum, Keukenhof bahçeleri, Kinderdijk yel değirmenleri ve Rotterdam
+                        mimarisi öne çıkar.</p>
+                    <a href="https://www.holland.com/global/tourism" target="_blank" rel="noopener noreferrer"
+                        class="official-link">Resmî turizm sitesini ziyaret et <i
+                            class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- MUTLAKA GÖRÜLMESİ GEREKEN YERLER -->
+    <section class="section-padding" id="places">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">DÜNYANIN EN ETKİLEYİCİ NOKTALARI</span>
+                <h2>Mutlaka Görülmesi Gereken Yerler</h2>
+                <p>Tarihi yapılar, doğal güzellikler ve unutulmaz manzaralar.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="place-card">
+                        <img src="https://images.unsplash.com/photo-1566139884669-6d4c8b1e4b1d?auto=format&fit=crop&w=900&q=85"
+                            alt="Kapadokya">
+                        <div class="place-content">
+                            <span class="place-country">TÜRKİYE</span>
+                            <h4>Kapadokya</h4>
+                            <p>Peri bacaları, yer altı şehirleri ve sıcak hava balonlarıyla ünlü eşsiz bir bölge.</p>
+                            <a href="#turkey">Türkiye rehberini incele <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="place-card">
+                        <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?auto=format&fit=crop&w=900&q=85"
+                            alt="Kolezyum">
+                        <div class="place-content">
+                            <span class="place-country">İTALYA</span>
+                            <h4>Kolezyum</h4>
+                            <p>Antik Roma döneminden kalan ve Roma tarihini yansıtan ünlü amfitiyatro.</p>
+                            <a href="#italy">İtalya rehberini incele <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="place-card">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=85"
+                            alt="Eyfel Kulesi">
+                        <div class="place-content">
+                            <span class="place-country">FRANSA</span>
+                            <h4>Eyfel Kulesi</h4>
+                            <p>Paris'in simgesi olan kule, şehrin en tanınmış yapılarından biridir.</p>
+                            <a href="#france">Fransa rehberini incele <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="place-card">
+                        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85"
+                            alt="Santorini">
+                        <div class="place-content">
+                            <span class="place-country">YUNANİSTAN</span>
+                            <h4>Santorini</h4>
+                            <p>Beyaz evleri, mavi kubbeleri ve Ege Denizi manzarasıyla tanınan ada.</p>
+                            <a href="#greece">Yunanistan rehberini incele <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="place-card">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85"
+                            alt="Kyoto">
+                        <div class="place-content">
+                            <span class="place-country">JAPONYA</span>
+                            <h4>Kyoto</h4>
+                            <p>Geleneksel tapınakları, bahçeleri ve tarihî sokaklarıyla Japon kültürünü yansıtır.</p>
+                            <a href="#japan">Japonya rehberini incele <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="place-card">
+                        <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85"
+                            alt="İsviçre Alpleri">
+                        <div class="place-content">
+                            <span class="place-country">İSVİÇRE</span>
+                            <h4>İsviçre Alpleri</h4>
+                            <p>Dağları, gölleri ve doğa manzaralarıyla öne çıkan etkileyici bir bölge.</p>
+                            <a href="#switzerland">İsviçre rehberini incele <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ULAŞIM REHBERİ -->
+    <section class="section-padding transport-section" id="transport">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">YOLCULUĞUNU PLANLA</span>
+                <h2>Ulaşım Rehberi</h2>
+                <p>Seyahat ederken kullanabileceğin farklı ulaşım seçeneklerini tanı.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-airplane"></i></div>
+                        <h4>Uçak</h4>
+                        <p>Uzun mesafeli ve ülkeler arası yolculuklarda hızlı bir ulaşım seçeneğidir. Uçuş öncesinde
+                            bilet, bagaj ve havalimanı bilgileri kontrol edilmelidir.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-train-front"></i></div>
+                        <h4>Tren</h4>
+                        <p>Özellikle Avrupa ve Asya'nın bazı bölgelerinde şehirler arası ulaşım için kullanılır.
+                            Manzaralı yolculuk imkânı sunabilir.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-bus-front"></i></div>
+                        <h4>Otobüs</h4>
+                        <p>Şehir içi ve şehirler arası ulaşımda yaygın kullanılan seçeneklerden biridir. Güzergâh ve
+                            sefer saatleri önceden incelenebilir.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="bi bi-car-front"></i></div>
+                        <h4>Otomobil</h4>
+                        <p>Özellikle farklı noktaları ziyaret etmek isteyenler için esnek bir ulaşım seçeneğidir. Yerel
+                            trafik kuralları ve park koşulları önemlidir.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- KONAKLAMA REHBERİ -->
+    <section class="section-padding" id="accommodation">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">KENDİNE UYGUN YERİ BUL</span>
+                <h2>Konaklama Rehberi</h2>
+                <p>Farklı seyahat türlerine uygun konaklama seçeneklerini incele.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card accommodation-card">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=85"
+                            alt="Otel odası">
+                        <div class="feature-card-content">
+                            <h4>Oteller</h4>
+                            <p>Farklı hizmet ve konfor seçenekleri sunan, kısa veya uzun süreli konaklamaya uygun
+                                işletmelerdir.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card accommodation-card">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=700&q=85"
+                            alt="Apart daire">
+                        <div class="feature-card-content">
+                            <h4>Apart Daireler</h4>
+                            <p>Mutfak ve yaşam alanı gibi imkânlarıyla özellikle daha uzun süreli konaklamalarda tercih
+                                edilebilir.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card accommodation-card">
+                        <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=700&q=85"
+                            alt="Butik otel">
+                        <div class="feature-card-content">
+                            <h4>Butik Oteller</h4>
+                            <p>Daha az odalı, kendine özgü tasarıma ve kişisel hizmet anlayışına sahip konaklama
+                                yerleridir.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-card accommodation-card">
+                        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=85"
+                            alt="Doğa içinde bungalov">
+                        <div class="feature-card-content">
+                            <h4>Bungalov ve Doğa Evleri</h4>
+                            <p>Doğayla iç içe, daha sakin bir tatil deneyimi arayanlar için farklı alternatifler sunar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DÜNYA MUTFAKLARI -->
+    <section class="section-padding food-section" id="food">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">LEZZETLERİN İZİNDE</span>
+                <h2>Dünya Mutfakları</h2>
+                <p>Farklı ülkelerin kültürlerini yemekleri üzerinden keşfet.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=85"
+                            alt="İtalyan pizzası">
+                        <div class="food-content">
+                            <span>İTALYA</span>
+                            <h4>Pizza</h4>
+                            <p>Hamur, domates sosu ve peynirle hazırlanan, farklı malzemelerle çeşitlendirilen İtalyan
+                                lezzeti.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=85"
+                            alt="Japon sushi">
+                        <div class="food-content">
+                            <span>JAPONYA</span>
+                            <h4>Sushi</h4>
+                            <p>Sirke ile tatlandırılmış pirinç ve farklı malzemelerle hazırlanan geleneksel Japon
+                                yemeği.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=85"
+                            alt="Türk kebabı">
+                        <div class="food-content">
+                            <span>TÜRKİYE</span>
+                            <h4>Kebap</h4>
+                            <p>Etin farklı pişirme yöntemleri ve baharatlarla hazırlandığı, bölgelere göre çeşitlenen
+                                lezzet.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85"
+                            alt="Fransız kruvasanı">
+                        <div class="food-content">
+                            <span>FRANSA</span>
+                            <h4>Kruvasan</h4>
+                            <p>Kat kat hamuruyla hazırlanan, özellikle kahvaltılarda tercih edilen Fransız hamur işi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=85"
+                            alt="Meksika tacoları">
+                        <div class="food-content">
+                            <span>MEKSİKA</span>
+                            <h4>Taco</h4>
+                            <p>Tortilla ekmeğinin çeşitli et, sebze ve soslarla doldurulmasıyla hazırlanan Meksika
+                                yemeği.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="food-card">
+                        <img src="https://images.unsplash.com/photo-1532634896-26909d0d4b9c?auto=format&fit=crop&w=800&q=85"
+                            alt="İspanyol churros">
+                        <div class="food-content">
+                            <span>İSPANYA</span>
+                            <h4>Churros</h4>
+                            <p>Kızartılmış hamurdan yapılan ve genellikle şeker veya çikolata sosuyla sunulan tatlı.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- DAHA FAZLA YEMEK -->
+            <div class="collapse" id="moreFood">
+                <div class="row g-4 mt-1">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="food-card">
+                            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=85"
+                                alt="Japon ramen">
+                            <div class="food-content">
+                                <span>JAPONYA</span>
+                                <h4>Ramen</h4>
+                                <p>Et veya sebze suyu, erişte ve çeşitli malzemelerle hazırlanan Japon çorbası.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="food-card">
+                            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=85"
+                                alt="Yunan salatası">
+                            <div class="food-content">
+                                <span>YUNANİSTAN</span>
+                                <h4>Yunan Salatası</h4>
+                                <p>Domates, salatalık, zeytin, soğan ve feta peyniriyle hazırlanan ferah bir salata.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="food-card">
+                            <img src="https://images.unsplash.com/photo-1548907040-4d42f4e4c8e1?auto=format&fit=crop&w=800&q=85"
+                                alt="İsviçre çikolatası">
+                            <div class="food-content">
+                                <span>İSVİÇRE</span>
+                                <h4>Çikolata</h4>
+                                <p>İsviçre, sütlü çikolata üretimi ve çikolata ustalığıyla dünya çapında tanınır.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="food-card">
+                            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=85"
+                                alt="Hollanda stroopwafel">
+                            <div class="food-content">
+                                <span>HOLLANDA</span>
+                                <h4>Stroopwafel</h4>
+                                <p>İnce iki gofret katmanı arasına karamel şurubu konularak hazırlanan tatlı.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-main" type="button" data-bs-toggle="collapse" data-bs-target="#moreFood"
+                    aria-expanded="false" aria-controls="moreFood">
+                    Daha Fazlası <i class="bi bi-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- GEZİ PLANLAMA FORMU -->
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-5">
+                    <span class="section-subtitle">YOLCULUĞUN BURADA BAŞLIYOR</span>
+                    <h2>Hayalindeki Geziyi Planla</h2>
+                    <p>
+                        Nasıl bir yolculuk hayal ettiğini bizimle paylaş.
+                        Gitmek istediğin ülkeyi, tarihini ve gezi tercihlerini
+                        belirleyerek kendi seyahat planını oluşturmaya başla.
+                    </p>
+
+                    <div class="contact-feature">
+                        <i class="bi bi-globe2"></i>
+                        <span>Yeni ülkeler ve kültürler keşfet.</span>
+                    </div>
+                    <div class="contact-feature">
+                        <i class="bi bi-map"></i>
+                        <span>Kendi seyahat tercihlerini belirle.</span>
+                    </div>
+                    <div class="contact-feature">
+                        <i class="bi bi-airplane"></i>
+                        <span>Hayalindeki yolculuğa hazırlan.</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="form-box">
+                        <h3>Gezi Planlama Formu</h3>
+                        <p>Hayalindeki yolculukla ilgili bilgileri doldur.</p>
+
+                        <form id="travelForm">
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Ad Soyad</label>
+                                    <input type="text" class="form-control" id="name" name="name"
+                                        placeholder="Adınızı giriniz" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">E-posta</label>
+                                    <input type="email" class="form-control" id="email" name="email"
+                                        placeholder="ornek@mail.com" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="country" class="form-label">Gitmek İstediğiniz Ülke</label>
+                                    <select class="form-select" id="country" name="country" required>
+                                        <option value="">Ülke seçiniz</option>
+                                        <option>Türkiye</option>
+                                        <option>İtalya</option>
+                                        <option>Fransa</option>
+                                        <option>Yunanistan</option>
+                                        <option>İspanya</option>
+                                        <option>Japonya</option>
+                                        <option>İsviçre</option>
+                                        <option>Hollanda</option>
+                                        <option>Diğer</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="date" class="form-label">Planlanan Tarih</label>
+                                    <input type="date" class="form-control" id="date" name="date">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="people" class="form-label">Kişi Sayısı</label>
+                                    <select class="form-select" id="people" name="people">
+                                        <option value="">Seçiniz</option>
+                                        <option>1 kişi</option>
+                                        <option>2 kişi</option>
+                                        <option>3-4 kişi</option>
+                                        <option>5 veya daha fazla</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="tripType" class="form-label">Gezi Türü</label>
+                                    <select class="form-select" id="tripType" name="tripType">
+                                        <option value="">Gezi türü seçiniz</option>
+                                        <option>Kültür ve tarih</option>
+                                        <option>Doğa ve macera</option>
+                                        <option>Deniz ve tatil</option>
+                                        <option>Yemek ve gastronomi</option>
+                                        <option>Şehir gezisi</option>
+                                        <option>Alışveriş</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="notes" class="form-label">Eklemek İstedikleriniz</label>
+                                    <textarea class="form-control" id="notes" name="notes" rows="4"
+                                        placeholder="Gezi hayalinizi anlatabilirsiniz..."></textarea>
+                                </div>
+
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-main w-100">Gezi Planımı Oluştur <i
+                                            class="bi bi-arrow-right"></i></button>
+                                </div>
+
+                            </div>
+                        </form>
+
+                        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+                    <a href="#home" class="footer-brand">
+                        <i class="bi bi-globe-americas"></i> Dünyayı Keşfet
+                    </a>
+                    <p>
+                        Dünyanın farklı ülkelerini, kültürlerini, doğal güzelliklerini
+                        ve lezzetlerini keşfetmek için hazırlanan gezi ve seyahat rehberi.
+                    </p>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h5>Hızlı Bağlantılar</h5>
+                    <a href="#destinations">Popüler Destinasyonlar</a>
+                    <a href="#guide">Ülke Rehberi</a>
+                    <a href="#places">Gezilecek Yerler</a>
+                    <a href="#food">Dünya Mutfakları</a>
+                </div>
+
+                <div class="col-6 col-lg-4">
+                    <h5>Diğer Bölümler</h5>
+                    <a href="#transport">Ulaşım Rehberi</a>
+                    <a href="#accommodation">Konaklama Rehberi</a>
+                    <a href="#contact">Gezi Planlama Formu</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2027 Dünyayı Keşfet | Gezi ve Seyahat Rehberi</p>
+                <a href="#home"><i class="bi bi-arrow-up-circle"></i> Yukarı Çık</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Form etkileşimi -->
+    <script>
+        const travelForm = document.getElementById("travelForm");
+        const formMessage = document.getElementById("formMessage");
+
+        travelForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const country = document.getElementById("country").value;
+
+            formMessage.textContent =
+                "Teşekkürler " + name + "! " + country +
+                " için gezi planı tercihin alındı. Bu form demo amaçlıdır; bilgiler bir sunucuya gönderilmez.";
+
+            formMessage.classList.add("show");
+            travelForm.reset();
+        });
+    </script>
+
+</body>
+
+</html>
